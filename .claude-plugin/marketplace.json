@@ -1,0 +1,2694 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "cascade-code-general-misc-2",
+  "owner": {
+    "name": "Josh Weaver",
+    "email": "joshua.r.weaver@gmail.com"
+  },
+  "metadata": {
+    "description": "code_general — misc (part 2)",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "2lab-ai-oh-my-claude",
+      "source": {
+        "source": "github",
+        "repo": "2lab-ai/oh-my-claude"
+      },
+      "description": "Claude Code plugin enabling AI-powered iterative development loops with continuous refinement. Inspired by oh-my-opencode for faster shipping cycles.",
+      "category": "code_general",
+      "tags": [
+        "ai-dev",
+        "iteration",
+        "automation",
+        "development",
+        "loop",
+        "ai-coding"
+      ]
+    },
+    {
+      "name": "jleechanorg-claude-commands",
+      "source": {
+        "source": "github",
+        "repo": "jleechanorg/claude-commands"
+      },
+      "description": "A collection of reusable Claude commands and utilities for automating common tasks and workflows.",
+      "category": "code_general",
+      "tags": [
+        "command-automation",
+        "utilities",
+        "workflow",
+        "commands",
+        "automation",
+        "helpers"
+      ]
+    },
+    {
+      "name": "niekcandaele-claude-helpers",
+      "source": {
+        "source": "github",
+        "repo": "niekcandaele/claude-helpers"
+      },
+      "description": "Specialized agents and commands for Claude Code extending functionality and automating common development patterns.",
+      "category": "code_general",
+      "tags": [
+        "agent-utilities",
+        "custom-commands",
+        "automation-helpers",
+        "agents",
+        "helpers",
+        "commands",
+        "automation",
+        "utilities"
+      ]
+    },
+    {
+      "name": "technicalpickles-pickled-claude-plugins",
+      "source": {
+        "source": "github",
+        "repo": "technicalpickles/pickled-claude-plugins"
+      },
+      "description": "Personal collection of Claude Code skills for streamlining development workflows and automating common coding tasks.",
+      "category": "code_general",
+      "tags": [
+        "development-tools",
+        "automation",
+        "productivity",
+        "plugins",
+        "skills",
+        "development",
+        "workflows"
+      ]
+    },
+    {
+      "name": "jmazzahacks-byteforge-claude-skills",
+      "source": {
+        "source": "github",
+        "repo": "jmazzahacks/byteforge-claude-skills"
+      },
+      "description": "Reusable Claude Code skills and patterns that codify software development best practices and common workflows.",
+      "category": "code_general",
+      "tags": [
+        "best-practices",
+        "design-patterns",
+        "development-tools",
+        "patterns",
+        "development",
+        "reusable",
+        "skills"
+      ]
+    },
+    {
+      "name": "nikiforovall-claude-code-rules",
+      "source": {
+        "source": "github",
+        "repo": "NikiforovAll/claude-code-rules"
+      },
+      "description": "Practical techniques and best practices for enhancing AI-assisted development workflows with Claude Code and coding standards.",
+      "category": "code_general",
+      "tags": [
+        "code-standards",
+        "workflow-enhancement",
+        "development-guide",
+        "claude",
+        "coding",
+        "best-practices",
+        "rules",
+        "development"
+      ]
+    },
+    {
+      "name": "valyuai-skills",
+      "source": {
+        "source": "github",
+        "repo": "valyuai/skills"
+      },
+      "description": "Collection of skills implementing best practices for Claude Code development and workflow optimization.",
+      "category": "code_general",
+      "tags": [
+        "code-standards",
+        "workflow-optimization",
+        "best-practices",
+        "skills",
+        "development"
+      ]
+    },
+    {
+      "name": "yzavyas-claude-1337",
+      "source": {
+        "source": "github",
+        "repo": "yzavyas/claude-1337"
+      },
+      "description": "Curated production patterns, decision frameworks, and evidence-based workflows for Claude Code development.",
+      "category": "code_general",
+      "tags": [
+        "production-patterns",
+        "best-practices",
+        "workflows",
+        "production",
+        "patterns",
+        "frameworks"
+      ]
+    },
+    {
+      "name": "basnijholt-agent-cli",
+      "source": {
+        "source": "github",
+        "repo": "basnijholt/agent-cl"
+      },
+      "description": "Local AI-powered command-line interface with a suite of autonomous tools for terminal automation and scripting. Ideal for developers who want intelligent CLI assistance.",
+      "category": "code_general",
+      "tags": [
+        "terminal-automation",
+        "local-ai",
+        "cli-agent",
+        "cli",
+        "command-line",
+        "ai-agent",
+        "automation",
+        "local"
+      ]
+    },
+    {
+      "name": "dianel555-dskills",
+      "source": {
+        "source": "github",
+        "repo": "Dianel555/DSkills"
+      },
+      "description": "CLI tool skills for AI coding assistants including Claude Code, Codex, and Gemini CLI, enabling command-line automation for development tasks.",
+      "category": "code_general",
+      "tags": [
+        "cli-tools",
+        "coding-assistant",
+        "automation",
+        "cli",
+        "skills",
+        "development"
+      ]
+    },
+    {
+      "name": "geyang-params-proto",
+      "source": {
+        "source": "github",
+        "repo": "geyang/params-proto"
+      },
+      "description": "Collection of decorators that makes shell argument passing declarative for configuration management.",
+      "category": "code_general",
+      "tags": [
+        "cli-tools",
+        "configuration-mgmt",
+        "dev-utilities",
+        "shell arguments",
+        "configuration",
+        "decorators",
+        "cli"
+      ]
+    },
+    {
+      "name": "prassoai-macroscope-local",
+      "source": {
+        "source": "github",
+        "repo": "prassoai/macroscope-local"
+      },
+      "description": "CLI tool for local development and analysis workflows.",
+      "category": "code_general",
+      "tags": [
+        "cli-tool",
+        "development",
+        "cli",
+        "local",
+        "macroscope"
+      ]
+    },
+    {
+      "name": "dariuszparys-claude-code-toolkit",
+      "source": {
+        "source": "github",
+        "repo": "dariuszparys/claude-code-toolk"
+      },
+      "description": "Developer toolkit extending Claude's code capabilities with utilities for software development workflows.",
+      "category": "code_general",
+      "tags": [
+        "code-development",
+        "developer-tools",
+        "automation",
+        "code",
+        "development",
+        "utilities",
+        "toolkit"
+      ]
+    },
+    {
+      "name": "davis7dotsh-better-context",
+      "source": {
+        "source": "github",
+        "repo": "davis7dotsh/better-contex"
+      },
+      "description": "Command-line tool for optimizing and enriching context windows for AI models and development workflows.",
+      "category": "code_general",
+      "tags": [
+        "ai-tools",
+        "developer-experience",
+        "context",
+        "cli",
+        "ai",
+        "optimization",
+        "development"
+      ]
+    },
+    {
+      "name": "dvdsgl-claude-canvas",
+      "source": {
+        "source": "github",
+        "repo": "dvdsgl/claude-canvas"
+      },
+      "description": "Extends Claude Code with an external monitor display for real-time visualization and debugging. Improves development experience and visibility.",
+      "category": "code_general",
+      "tags": [
+        "developer-tools",
+        "visualization",
+        "canvas",
+        "ui",
+        "display",
+        "debugging"
+      ]
+    },
+    {
+      "name": "feiskyer-claude-code-settings",
+      "source": {
+        "source": "github",
+        "repo": "feiskyer/claude-code-settings"
+      },
+      "description": "Customizable Claude Code configurations, commands, and agents for optimized development flow. Enables personalized coding environment.",
+      "category": "code_general",
+      "tags": [
+        "developer-tools",
+        "customization",
+        "claude",
+        "code",
+        "settings",
+        "config",
+        "agents"
+      ]
+    },
+    {
+      "name": "dev-jelly-pokemon-skills",
+      "source": {
+        "source": "github",
+        "repo": "dev-jelly/pokemon-skills"
+      },
+      "description": "Deterministic text RPG implementing Pokemon Gen 1 mechanics through structured data and explicit rule engines for controlled LLM behavior.",
+      "category": "code_general",
+      "tags": [
+        "game-development",
+        "rule-engine",
+        "simulation",
+        "game",
+        "rpg",
+        "pokemon",
+        "structured",
+        "deterministic"
+      ]
+    },
+    {
+      "name": "jasonxudeveloper-jengine",
+      "source": {
+        "source": "github",
+        "repo": "JasonXuDeveloper/JEngine"
+      },
+      "description": "Unity game engine solution enabling hot-reload and runtime code updates without restarting the application.",
+      "category": "code_general",
+      "tags": [
+        "game-development",
+        "runtime-patching",
+        "developer-tool",
+        "unity",
+        "runtime-update",
+        "hot-reload",
+        "c-sharp"
+      ]
+    },
+    {
+      "name": "rmyndharis-antigravity-skills",
+      "source": {
+        "source": "github",
+        "repo": "rmyndharis/antigravity-skills"
+      },
+      "description": "Skill pack for Unity game development. Provides guidance and tools for building games and interactive 3D applications with the Unity engine.",
+      "category": "code_general",
+      "tags": [
+        "game-development",
+        "unity-engine",
+        "3d-programming",
+        "unity",
+        "game development",
+        "3d",
+        "developer",
+        "skills"
+      ]
+    },
+    {
+      "name": "starwards-starwards",
+      "source": {
+        "source": "github",
+        "repo": "starwards/starwards"
+      },
+      "description": "Expert knowledge and patterns for Colyseus multiplayer game development including state sync and room architecture.",
+      "category": "code_general",
+      "tags": [
+        "game-dev",
+        "multiplayer",
+        "framework-patterns",
+        "colyseus",
+        "gaming",
+        "state-sync",
+        "architecture"
+      ]
+    },
+    {
+      "name": "aaddrick-gh-cli-search",
+      "source": {
+        "source": "github",
+        "repo": "aaddrick/gh-cli-search"
+      },
+      "description": "Comprehensive Claude Code plugin providing skills and commands for advanced GitHub CLI search workflows.",
+      "category": "code_general",
+      "tags": [
+        "github-integration",
+        "cli-tools",
+        "search",
+        "github",
+        "cli",
+        "gh-cli"
+      ]
+    },
+    {
+      "name": "airbytehq-airbyte",
+      "source": {
+        "source": "github",
+        "repo": "airbytehq/airbyte"
+      },
+      "description": "Airbyte integration that lists today's pull requests assigned to you or your team, filtering out external contributors for focused code review.",
+      "category": "code_general",
+      "tags": [
+        "github-integration",
+        "code-review",
+        "team-tools",
+        "pull requests",
+        "github integration",
+        "code review",
+        "task management",
+        "team collaboration"
+      ]
+    },
+    {
+      "name": "poorgramer-zack-copilot-mcp-tool",
+      "source": {
+        "source": "github",
+        "repo": "Poorgramer-Zack/copilot-mcp-tool"
+      },
+      "description": "MCP server enabling Claude to interact with GitHub Copilot CLI for large file analysis and codebase understanding using Copilot's extended token window.",
+      "category": "code_general",
+      "tags": [
+        "code-analysis",
+        "github-integration",
+        "mcp-server",
+        "github",
+        "copilot",
+        "codebase"
+      ]
+    },
+    {
+      "name": "troykelly-claude-skills",
+      "source": {
+        "source": "github",
+        "repo": "troykelly/claude-skills"
+      },
+      "description": "Collection of 28 GitHub-native skills enabling autonomous, issue-driven software development workflows with Claude Code.",
+      "category": "code_general",
+      "tags": [
+        "github-integration",
+        "workflow-automation",
+        "development",
+        "skills",
+        "github",
+        "workflow",
+        "automation"
+      ]
+    },
+    {
+      "name": "anthropics-claude-plugins-official-3",
+      "source": {
+        "source": "github",
+        "repo": "anthropics/claude-plugins-official"
+      },
+      "description": "Official Anthropic repository for building and publishing Claude plugins and MCPs. Reference implementation and SDK for extending Claude's capabilities.",
+      "category": "code_general",
+      "tags": [
+        "plugin-development",
+        "claude-integration",
+        "sdk",
+        "claude",
+        "plugins",
+        "mcp",
+        "extension",
+        "official"
+      ]
+    },
+    {
+      "name": "everyinc-compound-engineering-plugin",
+      "source": {
+        "source": "github",
+        "repo": "EveryInc/compound-engineering-plugin"
+      },
+      "description": "Comprehensive Claude Code plugin with engineering tools, tutor, git automation, and AI integrations.",
+      "category": "code_general",
+      "tags": [
+        "claude-plugin",
+        "engineering-tools",
+        "code-automation",
+        "plugin",
+        "engineering",
+        "claude-code",
+        "automation",
+        "tools"
+      ]
+    },
+    {
+      "name": "hanzei-mattermost-plugin-development",
+      "source": {
+        "source": "github",
+        "repo": "hanzei/mattermost-plugin-developmen"
+      },
+      "description": "Claude Code plugin specialized for Mattermost plugin development and architecture support.",
+      "category": "code_general",
+      "tags": [
+        "plugin-dev",
+        "mattermost",
+        "code-generation",
+        "plugin",
+        "development",
+        "architecture",
+        "code"
+      ]
+    },
+    {
+      "name": "sjnims-plugin-dev",
+      "source": {
+        "source": "github",
+        "repo": "sjnims/plugin-dev"
+      },
+      "description": "Comprehensive toolkit with 8 expert skills for Claude Code plugin development covering hooks, MCP integration, commands, and agents with best practices.",
+      "category": "code_general",
+      "tags": [
+        "plugin-dev",
+        "mcp-tools",
+        "plugin-development",
+        "mcp-integration",
+        "hooks",
+        "commands",
+        "agents"
+      ]
+    },
+    {
+      "name": "alexanderop-claude-code-builder",
+      "source": {
+        "source": "github",
+        "repo": "alexanderop/claude-code-builder"
+      },
+      "description": "A plugin for building and scaffolding code projects with Claude, enabling rapid development workflows.",
+      "category": "code_general",
+      "tags": [
+        "code-generation",
+        "project-setup",
+        "dev-automation",
+        "scaffolding",
+        "development",
+        "automation",
+        "claude-code"
+      ]
+    },
+    {
+      "name": "croffasia-cc-blueprint-toolkit",
+      "source": {
+        "source": "github",
+        "repo": "croffasia/cc-blueprint-toolk"
+      },
+      "description": "Claude Code plugin for blueprint-driven development workflows with smart code scaffolding and automation.",
+      "category": "code_general",
+      "tags": [
+        "code-dev",
+        "scaffolding",
+        "automation",
+        "blueprint",
+        "code-generation",
+        "development",
+        "claude-code"
+      ]
+    },
+    {
+      "name": "nprbst-speck",
+      "source": {
+        "source": "github",
+        "repo": "nprbst/speck"
+      },
+      "description": "Opinionated, extensible spec framework optimized for Claude Code with enhanced scaffolding capabilities.",
+      "category": "code_general",
+      "tags": [
+        "code-scaffolding",
+        "framework",
+        "development-acceleration",
+        "spec-framework",
+        "scaffolding",
+        "claude-code",
+        "extensible",
+        "development"
+      ]
+    },
+    {
+      "name": "yofine-skills",
+      "source": {
+        "source": "github",
+        "repo": "yofine/skills"
+      },
+      "description": "Development skills for creating and managing project blueprints, enabling structured project setup and scaffolding.",
+      "category": "code_general",
+      "tags": [
+        "project-scaffolding",
+        "development-tools",
+        "blueprint-creation",
+        "blueprinter",
+        "project",
+        "scaffolding",
+        "setup",
+        "framework"
+      ]
+    },
+    {
+      "name": "borghei-claude-skills",
+      "source": {
+        "source": "github",
+        "repo": "borghei/Claude-Skills"
+      },
+      "description": "Massive 225+ skill collection (613 Python tools, 32 agents) for Claude Code and coding assistants. Covers web development, data, automation, and agent patterns.",
+      "category": "code_general",
+      "tags": [
+        "skill-library",
+        "multi-agent",
+        "code-automation",
+        "skills",
+        "agents",
+        "python",
+        "tools",
+        "plugins",
+        "automation"
+      ]
+    },
+    {
+      "name": "obie-skills",
+      "source": {
+        "source": "github",
+        "repo": "obie/skills"
+      },
+      "description": "Production-ready skills library for enhanced development workflows. Curated collection of tested skills for Claude Code deployments.",
+      "category": "code_general",
+      "tags": [
+        "skill-marketplace",
+        "production-code",
+        "workflows",
+        "skills-marketplace",
+        "production-skills",
+        "development-workflows",
+        "library"
+      ]
+    },
+    {
+      "name": "rand-cc-polymath",
+      "source": {
+        "source": "github",
+        "repo": "rand/cc-polymath"
+      },
+      "description": "Production-ready Claude Code skills library spanning cloud infrastructure, design, and advanced math. Context-efficient and quality-optimized for real-world applications.",
+      "category": "code_general",
+      "tags": [
+        "multi-domain",
+        "production-code",
+        "skill-marketplace",
+        "skills-library",
+        "cloud-infrastructure",
+        "design",
+        "mathematics",
+        "production-ready"
+      ]
+    },
+    {
+      "name": "tsilva-claudeskillz",
+      "source": {
+        "source": "github",
+        "repo": "tsilva/claudeskillz"
+      },
+      "description": "Modular skills library supercharging Claude Code with specialized, reusable capabilities.",
+      "category": "code_general",
+      "tags": [
+        "skill-library",
+        "modularity",
+        "skills",
+        "modules",
+        "capabilities",
+        "enhancement",
+        "specialized"
+      ]
+    },
+    {
+      "name": "letz-ai-letzai-skill",
+      "source": {
+        "source": "github",
+        "repo": "letz-ai/letzai-skill"
+      },
+      "description": "Provides API integration and connectivity functions. Enables developers to build and connect AI-powered workflows and services.",
+      "category": "code_general",
+      "tags": [
+        "api-integration",
+        "developer-tools",
+        "api",
+        "integration",
+        "connectivity",
+        "development",
+        "tools"
+      ]
+    },
+    {
+      "name": "omer-metin-skills-for-antigravity-2",
+      "source": {
+        "source": "github",
+        "repo": "omer-metin/skills-for-antigravity"
+      },
+      "description": "Agent skills for building and managing cryptocurrency trading bots with API integration and strategy execution.",
+      "category": "code_general",
+      "tags": [
+        "crypto-trading",
+        "bot-development",
+        "api-integration",
+        "crypto",
+        "trading",
+        "bot",
+        "automation",
+        "blockchain"
+      ]
+    },
+    {
+      "name": "shopify-shopify-ai-toolkit",
+      "source": {
+        "source": "github",
+        "repo": "shopify/shopify-ai-toolk"
+      },
+      "description": "AI skill providing access to Shopify development documentation, APIs, and best practices for building custom Shopify apps and extensions.",
+      "category": "code_general",
+      "tags": [
+        "dev-documentation",
+        "api-reference",
+        "integration",
+        "shopify",
+        "development",
+        "api",
+        "documentation",
+        "custom-apps"
+      ]
+    },
+    {
+      "name": "choam2426-cmdlens",
+      "source": {
+        "source": "github",
+        "repo": "choam2426/CmdLens"
+      },
+      "description": "Claude Code plugin that explains and demystifies bash commands with detailed breakdowns and safety checks.",
+      "category": "code_general",
+      "tags": [
+        "code-explanation",
+        "bash-helper",
+        "bash",
+        "command-explanation",
+        "linux",
+        "terminal"
+      ]
+    },
+    {
+      "name": "pluginagentmarketplace-custom-plugin-bash-shell",
+      "source": {
+        "source": "github",
+        "repo": "pluginagentmarketplace/custom-plugin-bash-shell"
+      },
+      "description": "Bash and Shell scripting roadmap plugin providing guidance for command-line automation with Claude.",
+      "category": "code_general",
+      "tags": [
+        "shell-scripting",
+        "bash",
+        "cli-tools",
+        "shell",
+        "scripting",
+        "roadmap",
+        "cli"
+      ]
+    },
+    {
+      "name": "superscript-scrip",
+      "source": {
+        "source": "github",
+        "repo": "SuperScript/scrip"
+      },
+      "description": "Shell script utilities and tools built in SuperScript style for command-line automation.",
+      "category": "code_general",
+      "tags": [
+        "shell-scripting",
+        "bash",
+        "automation",
+        "shell",
+        "scripts",
+        "utilities"
+      ]
+    },
+    {
+      "name": "jeanluciano-quaestor",
+      "source": {
+        "source": "github",
+        "repo": "jeanluciano/quaestor"
+      },
+      "description": "Minimal Claude Code configuration framework for streamlined agent setup and minimal boilerplate.",
+      "category": "code_general",
+      "tags": [
+        "code-config",
+        "setup-automation",
+        "claude-code",
+        "configuration",
+        "agent-setup",
+        "framework"
+      ]
+    },
+    {
+      "name": "kenkaiii-minimal-claude",
+      "source": {
+        "source": "github",
+        "repo": "KenKaiii/minimal-claude"
+      },
+      "description": "Intelligent Claude Code plugin that auto-configures linting, typechecking, and parallel agent-based fixing.",
+      "category": "code_general",
+      "tags": [
+        "code-quality",
+        "automation",
+        "development-tools",
+        "linting",
+        "typechecking",
+        "auto-configuration",
+        "code quality"
+      ]
+    },
+    {
+      "name": "technickai-ai-coding-config",
+      "source": {
+        "source": "github",
+        "repo": "TechNickAI/ai-coding-conf"
+      },
+      "description": "Comprehensive Claude Code configuration with 18 commands, 24 agents, and 33 coding rules. Establishes standardized development practices and patterns.",
+      "category": "code_general",
+      "tags": [
+        "code-configuration",
+        "development-standards",
+        "automation-rules",
+        "configuration",
+        "coding-rules",
+        "agents",
+        "commands",
+        "standards"
+      ]
+    },
+    {
+      "name": "guillempuche-ai-agent-readability-improver",
+      "source": {
+        "source": "github",
+        "repo": "guillempuche/ai-agent-readability-improver"
+      },
+      "description": "Agent that enhances code readability through intelligent renaming, commenting, and whitespace optimization for complex logic.",
+      "category": "code_general",
+      "tags": [
+        "code-quality",
+        "readability",
+        "documentation",
+        "refactoring"
+      ]
+    },
+    {
+      "name": "rahulsub-code-practices-plugin",
+      "source": {
+        "source": "github",
+        "repo": "rahulsub/code-practices-plugin"
+      },
+      "description": "A plugin repository focused on enforcing code quality standards and best practices in Claude Code development.",
+      "category": "code_general",
+      "tags": [
+        "code-quality",
+        "best-practices",
+        "linting",
+        "code",
+        "practices",
+        "quality",
+        "standards",
+        "plugin"
+      ]
+    },
+    {
+      "name": "zircote-lsp-marketplace",
+      "source": {
+        "source": "github",
+        "repo": "zircote/lsp-marketplace"
+      },
+      "description": "Curated marketplace of 28 LSP-enabled Claude Code plugins with automated code quality hooks.",
+      "category": "code_general",
+      "tags": [
+        "code-quality",
+        "lsp",
+        "automation",
+        "plugins",
+        "marketplace"
+      ]
+    },
+    {
+      "name": "flora131-atomic",
+      "source": {
+        "source": "github",
+        "repo": "flora131/atomic"
+      },
+      "description": "Comprehensive harness for understanding, researching, and planning features in any codebase, with autonomous capabilities for shipping complex features end-to-end.",
+      "category": "code_general",
+      "tags": [
+        "code-understanding",
+        "autonomous-coding",
+        "feature-planning",
+        "codebase-analysis",
+        "code-planning",
+        "autonomous-development",
+        "feature-implementation"
+      ]
+    },
+    {
+      "name": "lis186-sourceatlas",
+      "source": {
+        "source": "github",
+        "repo": "lis186/SourceAtlas"
+      },
+      "description": "AI-powered slash commands for Claude Code and OpenSkills (Cursor, Windsurf, Gemini) that enable fast codebase understanding and navigation.",
+      "category": "code_general",
+      "tags": [
+        "code-analysis",
+        "codebase-navigation",
+        "productivity",
+        "codebase",
+        "analysis",
+        "slash-commands",
+        "explorer",
+        "understanding"
+      ]
+    },
+    {
+      "name": "shihwesley-mercator-ai",
+      "source": {
+        "source": "github",
+        "repo": "shihwesley/mercator-a"
+      },
+      "description": "Merkle-enhanced codebase mapping for AI agents with O(1) change detection and zero-token staleness prevention. Optimizes context freshness.",
+      "category": "code_general",
+      "tags": [
+        "code-analysis",
+        "performance-optimization",
+        "change-detection",
+        "codebase-mapping",
+        "merkle-tree",
+        "optimization"
+      ]
+    },
+    {
+      "name": "alekspetrov-navigator",
+      "source": {
+        "source": "github",
+        "repo": "alekspetrov/navigator"
+      },
+      "description": "Claude Code plugin extending session context from 7 to 20+ exchanges preventing mid-project crashes. Developer productivity tool for long-running coding sessions.",
+      "category": "code_general",
+      "tags": [
+        "developer-productivity",
+        "session-management",
+        "crash-prevention",
+        "context-management",
+        "session-persistence",
+        "productivity",
+        "claude-code"
+      ]
+    },
+    {
+      "name": "jasonpaulso-jasonschulz-plugins",
+      "source": {
+        "source": "github",
+        "repo": "jasonpaulso/jasonschulz-plugins"
+      },
+      "description": "Claude Code plugin collection including project context sync and additional utilities for development workflows.",
+      "category": "code_general",
+      "tags": [
+        "plugin-collection",
+        "context-management",
+        "workflow",
+        "plugins",
+        "context-sync",
+        "project-management",
+        "utilities",
+        "development"
+      ]
+    },
+    {
+      "name": "veelenga-jot-mcp",
+      "source": {
+        "source": "github",
+        "repo": "veelenga/jot-mcp"
+      },
+      "description": "Lightweight MCP server for maintaining coding context and project state across multiple Claude sessions, improving continuity.",
+      "category": "code_general",
+      "tags": [
+        "context-persistence",
+        "session-management",
+        "mcp",
+        "context-management",
+        "session-continuity",
+        "mcp-server",
+        "coding-context"
+      ]
+    },
+    {
+      "name": "mgomes-3xo-suit",
+      "source": {
+        "source": "github",
+        "repo": "mgomes/3xo-su"
+      },
+      "description": "Configuration and dotfiles repository optimized for AI-era development workflows and Claude Code productivity.",
+      "category": "code_general",
+      "tags": [
+        "dev-environment",
+        "configuration",
+        "productivity-setup",
+        "dotfiles",
+        "setup",
+        "ai-tools",
+        "development"
+      ]
+    },
+    {
+      "name": "thrownlemon-cc-hooks-custom",
+      "source": {
+        "source": "github",
+        "repo": "ThrownLemon/cc-hooks-custom"
+      },
+      "description": "Custom hooks and status line enhancements for Claude Code development environment.",
+      "category": "code_general",
+      "tags": [
+        "environment-customization",
+        "dev-hooks",
+        "ui-enhancement",
+        "claude-code",
+        "hooks",
+        "customization",
+        "status-line",
+        "development"
+      ]
+    },
+    {
+      "name": "wkh237-tmux-team",
+      "source": {
+        "source": "github",
+        "repo": "wkh237/tmux-team"
+      },
+      "description": "Terminal multiplexer plugin for team-based collaborative development and coordinated tmux session management.",
+      "category": "code_general",
+      "tags": [
+        "terminal",
+        "collaboration",
+        "dev-environment",
+        "tmux",
+        "dev-tools",
+        "session-management"
+      ]
+    },
+    {
+      "name": "bostonaholic-rpikit",
+      "source": {
+        "source": "github",
+        "repo": "bostonaholic/rpik"
+      },
+      "description": "Claude Code plugin implementing Research-Plan-Implement framework for structured, disciplined software engineering workflows.",
+      "category": "code_general",
+      "tags": [
+        "development-framework",
+        "code-discipline",
+        "workflow-structure",
+        "framework",
+        "software-engineering",
+        "research",
+        "planning",
+        "implementation",
+        "methodology"
+      ]
+    },
+    {
+      "name": "yonatangross-orchestkit",
+      "source": {
+        "source": "github",
+        "repo": "yonatangross/orchestk"
+      },
+      "description": "Complete AI development toolkit for Claude Code with 89 skills, 31 agents, and 99 hooks. Production-ready patterns for full-stack development.",
+      "category": "code_general",
+      "tags": [
+        "development-framework",
+        "code-generation",
+        "production-patterns",
+        "claude-code",
+        "full-stack",
+        "skills",
+        "agents",
+        "development-toolkit"
+      ]
+    },
+    {
+      "name": "zigrivers-scaffold",
+      "source": {
+        "source": "github",
+        "repo": "zigrivers/scaffold"
+      },
+      "description": "TypeScript CLI assembling AI-powered prompts through 54 structured pipeline steps across 15 phases, guiding idea-to-software with Claude Code.",
+      "category": "code_general",
+      "tags": [
+        "development-framework",
+        "workflow-automation",
+        "ai-guidance",
+        "scaffold",
+        "typescript",
+        "cli",
+        "workflow",
+        "pipeline",
+        "ai-assistance"
+      ]
+    },
+    {
+      "name": "medusajs-medusa-agent-skills-2",
+      "source": {
+        "source": "github",
+        "repo": "medusajs/medusa-agent-skills"
+      },
+      "description": "Agent skills covering best practices for Medusa storefronts. Includes design patterns, performance optimization, and user experience guidelines.",
+      "category": "code_general",
+      "tags": [
+        "storefront-optimization",
+        "design-patterns",
+        "best-practices",
+        "medusa",
+        "storefront",
+        "ecommerce",
+        "ux-design"
+      ]
+    },
+    {
+      "name": "shopsys-claude-plugins",
+      "source": {
+        "source": "github",
+        "repo": "shopsys/claude-plugins"
+      },
+      "description": "Official plugins and skills designed specifically for Shopsys developers building e-commerce solutions with Claude Code.",
+      "category": "code_general",
+      "tags": [
+        "ecommerce-dev",
+        "platform-specific",
+        "developer-tools",
+        "shopsys",
+        "ecommerce",
+        "plugins",
+        "development"
+      ]
+    },
+    {
+      "name": "shopwarelabs-ai-coding-tools",
+      "source": {
+        "source": "github",
+        "repo": "shopwareLabs/ai-coding-tools"
+      },
+      "description": "Claude Code plugin marketplace for Shopware development, providing MCP servers, skills, agents, and hooks for e-commerce workflows.",
+      "category": "code_general",
+      "tags": [
+        "e-commerce-dev",
+        "marketplace",
+        "shopware",
+        "e-commerce",
+        "plugins",
+        "mcp-servers"
+      ]
+    },
+    {
+      "name": "708u-twig",
+      "source": {
+        "source": "github",
+        "repo": "708u/tw"
+      },
+      "description": "Simplify git worktree and branch management with configurable symlinks, change carrying, and cleanup. Built for developers managing complex branching workflows.",
+      "category": "code_general",
+      "tags": [
+        "version-control",
+        "dev-automation",
+        "git",
+        "worktree",
+        "branch-management",
+        "symlinks",
+        "dev-tools"
+      ]
+    },
+    {
+      "name": "johnclyde-clydehub",
+      "source": {
+        "source": "github",
+        "repo": "johnclyde/clydehub"
+      },
+      "description": "An opinionated Git workflow plugin for Claude Code enabling clean commits, smart staging, and zero attribution tracking.",
+      "category": "code_general",
+      "tags": [
+        "git-integration",
+        "workflow-automation",
+        "git",
+        "workflow",
+        "commits",
+        "staging",
+        "version-control"
+      ]
+    },
+    {
+      "name": "omegaice-git-lines",
+      "source": {
+        "source": "github",
+        "repo": "Omegaice/git-lines"
+      },
+      "description": "Git-focused Claude Code plugin for repository analysis and line-level code inspection.",
+      "category": "code_general",
+      "tags": [
+        "git-integration",
+        "code-analysis",
+        "vcs",
+        "git",
+        "repository",
+        "version-control"
+      ]
+    },
+    {
+      "name": "appleboy-codegpt",
+      "source": {
+        "source": "github",
+        "repo": "appleboy/CodeGPT"
+      },
+      "description": "Generates thoughtful git commit messages and automated code reviews using GPT-4. Installed as a git hook for seamless workflow integration.",
+      "category": "code_general",
+      "tags": [
+        "git-integration",
+        "code-review",
+        "git",
+        "commit",
+        "automation",
+        "cli"
+      ]
+    },
+    {
+      "name": "recidiviz-pulse-data",
+      "source": {
+        "source": "github",
+        "repo": "Recidiviz/pulse-data"
+      },
+      "description": "Skill for creating clear, structured git commit messages from code changes automatically.",
+      "category": "code_general",
+      "tags": [
+        "git-integration",
+        "automation",
+        "git",
+        "commit",
+        "message",
+        "version-control"
+      ]
+    },
+    {
+      "name": "stared-vibe-commit",
+      "source": {
+        "source": "github",
+        "repo": "stared/vibe-comm"
+      },
+      "description": "Claude skill for generating engaging, contextual commit messages with guided prompts.",
+      "category": "code_general",
+      "tags": [
+        "git-integration",
+        "code-generation",
+        "automation",
+        "git",
+        "commit-messages",
+        "code",
+        "writing"
+      ]
+    },
+    {
+      "name": "digitalpetri-modbus",
+      "source": {
+        "source": "github",
+        "repo": "digitalpetri/modbus"
+      },
+      "description": "Skill that creates git commits with user approval workflow, enabling safe, auditable code changes through conversational interface.",
+      "category": "code_general",
+      "tags": [
+        "git-integration",
+        "code-management",
+        "workflow",
+        "git",
+        "version-control",
+        "commits",
+        "automation",
+        "approval"
+      ]
+    },
+    {
+      "name": "m16khb-cc-essential",
+      "source": {
+        "source": "github",
+        "repo": "m16khb/cc-essential"
+      },
+      "description": "Claude Code plugin providing essential features for Atomic and Conventional Commit support.",
+      "category": "code_general",
+      "tags": [
+        "git-integration",
+        "code-quality",
+        "commit-standards",
+        "commits",
+        "git",
+        "conventional",
+        "atomic",
+        "development"
+      ]
+    },
+    {
+      "name": "mmmiiin-claude-pr-logger",
+      "source": {
+        "source": "github",
+        "repo": "MMMIIIN/claude-pr-logger"
+      },
+      "description": "Claude Code plugin for automated pull request logging and tracking.",
+      "category": "code_general",
+      "tags": [
+        "git-integration",
+        "logging",
+        "pull-requests",
+        "git",
+        "automation"
+      ]
+    },
+    {
+      "name": "georgeguimaraes-claude-code-graphite",
+      "source": {
+        "source": "github",
+        "repo": "georgeguimaraes/claude-code-graphite"
+      },
+      "description": "Claude Code plugins tailored for Graphite stacked pull request workflows, streamlining multi-PR management.",
+      "category": "code_general",
+      "tags": [
+        "git-workflow",
+        "pr-management",
+        "code-review",
+        "graphite",
+        "pull-requests",
+        "git",
+        "workflow",
+        "stacked-prs"
+      ]
+    },
+    {
+      "name": "jkomoros-community-patterns",
+      "source": {
+        "source": "github",
+        "repo": "jkomoros/community-patterns"
+      },
+      "description": "Community-driven Git workflow patterns and best practices for effective version control and collaboration in development teams.",
+      "category": "code_general",
+      "tags": [
+        "git",
+        "version-control",
+        "development",
+        "workflow",
+        "patterns",
+        "collaboration"
+      ]
+    },
+    {
+      "name": "metamask-ocap-kernel",
+      "source": {
+        "source": "github",
+        "repo": "MetaMask/ocap-kernel"
+      },
+      "description": "Streamlines code commits with optional code quality checks. Automatically commits changes to current or new feature branches.",
+      "category": "code_general",
+      "tags": [
+        "git-workflow",
+        "code-commit",
+        "automation",
+        "git",
+        "commit",
+        "code-quality",
+        "branch"
+      ]
+    },
+    {
+      "name": "alwinpaul1-claude-hud-enhanced",
+      "source": {
+        "source": "github",
+        "repo": "alwinpaul1/claude-hud-enhanced"
+      },
+      "description": "Enhanced Claude Code IDE HUD plugin with custom color themes, precise token counting, and advanced UI features.",
+      "category": "code_general",
+      "tags": [
+        "ui-enhancement",
+        "ide-integration",
+        "developer-tools",
+        "hud",
+        "ui",
+        "tokens",
+        "themes",
+        "ide"
+      ]
+    },
+    {
+      "name": "jasonkneen-kiro",
+      "source": {
+        "source": "github",
+        "repo": "jasonkneen/kiro"
+      },
+      "description": "System prompts and configuration for Amazon's Kiro IDE, designed to optimize Claude's code assistance within the Kiro development environment.",
+      "category": "code_general",
+      "tags": [
+        "ide-integration",
+        "prompt-engineering",
+        "ide",
+        "prompts",
+        "amazon",
+        "kiro",
+        "development"
+      ]
+    },
+    {
+      "name": "piebald-ai-claude-code-lsps",
+      "source": {
+        "source": "github",
+        "repo": "Piebald-AI/claude-code-lsps"
+      },
+      "description": "Marketplace and framework for Language Server Protocol integrations with Claude Code, enabling enhanced development tool support.",
+      "category": "code_general",
+      "tags": [
+        "code-tools",
+        "developer-infrastructure",
+        "integration-platform",
+        "lsp",
+        "language-servers",
+        "marketplace",
+        "ide-integration"
+      ]
+    },
+    {
+      "name": "agentic-dev-io-mcp-code-execution",
+      "source": {
+        "source": "github",
+        "repo": "agentic-dev-io/mcp-code-execution"
+      },
+      "description": "Token-efficient MCP server that reduces context usage by 95-99% through progressive tool disclosure and in-environment code execution.",
+      "category": "code_general",
+      "tags": [
+        "mcp-integration",
+        "performance-optimization",
+        "mcp-server",
+        "code-execution",
+        "token-efficiency",
+        "context-optimization"
+      ]
+    },
+    {
+      "name": "helloworldsungin-ark-ai-mcp",
+      "source": {
+        "source": "github",
+        "repo": "HelloWorldSungin/ark-ai-mcp"
+      },
+      "description": "Model Context Protocol wrapper skills for GitHub, Linear, and web automation tools via mcporter CLI, enabling seamless integration with development workflows.",
+      "category": "code_general",
+      "tags": [
+        "github-integration",
+        "project-management",
+        "workflow-automation",
+        "github",
+        "linear",
+        "mcp",
+        "automation",
+        "integration"
+      ]
+    },
+    {
+      "name": "yoloshii-mcp-code-execution-enhanced",
+      "source": {
+        "source": "github",
+        "repo": "yoloshii/mcp-code-execution-enhanced"
+      },
+      "description": "Basic MCP skill demonstrating CLI-based code execution pattern for fetching and processing URL content. Educational reference for MCP development.",
+      "category": "code_general",
+      "tags": [
+        "mcp",
+        "code-execution",
+        "tutorial",
+        "fetch",
+        "cli",
+        "example"
+      ]
+    },
+    {
+      "name": "ellyseum-claude-plugins",
+      "source": {
+        "source": "github",
+        "repo": "ellyseum/claude-plugins"
+      },
+      "description": "Curated collection of Claude Code plugins including clipboard, screenshots, video analysis, and secrets management.",
+      "category": "code_general",
+      "tags": [
+        "multimedia-tools",
+        "data-management",
+        "plugin-collection",
+        "claude-code",
+        "plugins",
+        "clipboard",
+        "screenshots",
+        "video-analysis"
+      ]
+    },
+    {
+      "name": "markusodenthal-the-knowledge-stack",
+      "source": {
+        "source": "github",
+        "repo": "MarkusOdenthal/the-knowledge-stack"
+      },
+      "description": "Developer-focused Claude Code plugins for shipping production code faster with specialized tools and workflows.",
+      "category": "code_general",
+      "tags": [
+        "code-tools",
+        "developer-focused",
+        "plugin-suite",
+        "developer-plugins",
+        "shipping",
+        "productivity",
+        "workflows"
+      ]
+    },
+    {
+      "name": "olioapps-claude-code-plugins",
+      "source": {
+        "source": "github",
+        "repo": "olioapps/claude-code-plugins"
+      },
+      "description": "Olio Apps' Claude Code plugin marketplace featuring custom agents, commands, and workflows. Designed for enhanced AI-assisted development.",
+      "category": "code_general",
+      "tags": [
+        "plugin-suite",
+        "agent-framework",
+        "workflow-tools",
+        "plugins",
+        "agents",
+        "commands",
+        "workflows",
+        "development"
+      ]
+    },
+    {
+      "name": "johanspannare-awesome-claude-extensions",
+      "source": {
+        "source": "github",
+        "repo": "JohanSpannare/awesome-claude-extensions"
+      },
+      "description": "Curated collection of Claude skills designed for real-world software development use cases.",
+      "category": "code_general",
+      "tags": [
+        "skill-collection",
+        "best-practices",
+        "development",
+        "skills",
+        "plugins",
+        "tools",
+        "reference"
+      ]
+    },
+    {
+      "name": "nthplusio-functional-claude",
+      "source": {
+        "source": "github",
+        "repo": "nthplusio/functional-claude"
+      },
+      "description": "Marketplace collection of functional Claude Code skills and plugins used in production at Nthplus.",
+      "category": "code_general",
+      "tags": [
+        "plugin-collection",
+        "production-ready",
+        "functional-programming",
+        "functional",
+        "skills",
+        "plugins",
+        "production",
+        "marketplace"
+      ]
+    },
+    {
+      "name": "thecarlo-carlo-marketplace",
+      "source": {
+        "source": "github",
+        "repo": "thecarlo/carlo-marketplace"
+      },
+      "description": "Curated collection of Claude skills including Lambda bootstrapping, Git commit generation, and Zod validation expertise.",
+      "category": "code_general",
+      "tags": [
+        "aws",
+        "git",
+        "validation",
+        "lambda",
+        "zod"
+      ]
+    },
+    {
+      "name": "partme-ai-full-stack-skills",
+      "source": {
+        "source": "github",
+        "repo": "partme-ai/full-stack-skills"
+      },
+      "description": "Free marketplace of AI-powered skills for full-stack development, offering practical toolsets across multiple platforms and development domains.",
+      "category": "code_general",
+      "tags": [
+        "skill-marketplace",
+        "development-tools",
+        "multi-platform",
+        "full-stack",
+        "development",
+        "ai skills",
+        "marketplace",
+        "tools"
+      ]
+    },
+    {
+      "name": "potenlab-marketplace-potenlab",
+      "source": {
+        "source": "github",
+        "repo": "potenlab/marketplace-potenlab"
+      },
+      "description": "Official Potenlab repository of modular commands and pre-configured skills for Claude Code workflow automation and productivity.",
+      "category": "code_general",
+      "tags": [
+        "workflow-automation",
+        "command-library",
+        "skill-marketplace",
+        "marketplace",
+        "command",
+        "skill",
+        "automation",
+        "workflow"
+      ]
+    },
+    {
+      "name": "schwepps-skills",
+      "source": {
+        "source": "github",
+        "repo": "schwepps/skills"
+      },
+      "description": "Documentation-based skills marketplace extending Claude Code with specialized workflows and domain expertise.",
+      "category": "code_general",
+      "tags": [
+        "skill-marketplace",
+        "workflow-library",
+        "marketplace",
+        "skills",
+        "workflows",
+        "documentation",
+        "specialized"
+      ]
+    },
+    {
+      "name": "mattbrailsford-speckl",
+      "source": {
+        "source": "github",
+        "repo": "mattbrailsford/speckl"
+      },
+      "description": "Spec-driven development approach for Claude Code. Uses specifications to guide code generation and ensure requirements alignment.",
+      "category": "code_general",
+      "tags": [
+        "spec-driven-development",
+        "requirements",
+        "code-generation",
+        "specification",
+        "spec-driven",
+        "development",
+        "alignment"
+      ]
+    },
+    {
+      "name": "rickardp-blueprint-mode",
+      "source": {
+        "source": "github",
+        "repo": "rickardp/blueprint-mode"
+      },
+      "description": "Claude skills for specification-driven development with AI-assisted coding practices.",
+      "category": "code_general",
+      "tags": [
+        "spec-driven",
+        "coding-skills",
+        "blueprint",
+        "skills",
+        "ai-coding",
+        "development"
+      ]
+    },
+    {
+      "name": "srnnkls-tropos",
+      "source": {
+        "source": "github",
+        "repo": "srnnkls/tropos"
+      },
+      "description": "Spec-driven development workflow plugins for Claude Code.",
+      "category": "code_general",
+      "tags": [
+        "development-workflow",
+        "spec-driven",
+        "workflow",
+        "plugins",
+        "development",
+        "tropos"
+      ]
+    },
+    {
+      "name": "ant-design-antd-skill",
+      "source": {
+        "source": "github",
+        "repo": "ant-design/antd-skill"
+      },
+      "description": "Specialized agent skill for Ant Design component library enabling rapid UI development with design system best practices.",
+      "category": "code_general",
+      "tags": [
+        "design-system",
+        "ui-components",
+        "react-dev",
+        "ant-design",
+        "react",
+        "frontend"
+      ]
+    },
+    {
+      "name": "binjuhor-shadcn-lar-1",
+      "source": {
+        "source": "github",
+        "repo": "binjuhor/shadcn-lar"
+      },
+      "description": "Frontend UI/UX design skill with 50+ styles, 21 color palettes, and multi-framework support (React, Vue, Svelte, Flutter) for creating beautiful, production-ready interfaces.",
+      "category": "code_general",
+      "tags": [
+        "ui-design",
+        "design-system",
+        "frontend",
+        "styles",
+        "components"
+      ]
+    },
+    {
+      "name": "the1studio-theone-training-skills",
+      "source": {
+        "source": "github",
+        "repo": "The1Studio/theone-training-skills"
+      },
+      "description": "Frontend design mastery skill with 50+ styles, 21 color palettes, 50 font pairings, and 20 chart designs for stunning interfaces across React, Vue, Flutter, and more.",
+      "category": "code_general",
+      "tags": [
+        "design-system",
+        "ui-ux",
+        "frontend-design",
+        "ui-design",
+        "ux",
+        "frontend",
+        "styling"
+      ]
+    },
+    {
+      "name": "gastownhall-beads",
+      "source": {
+        "source": "github",
+        "repo": "gastownhall/beads"
+      },
+      "description": "Memory upgrade plugin that extends coding agents with persistent context and state management across sessions.",
+      "category": "code_general",
+      "tags": [
+        "agent-memory",
+        "plugin",
+        "agent-tools",
+        "agent memory",
+        "coding plugin",
+        "context management",
+        "persistent state",
+        "agent enhancement"
+      ]
+    },
+    {
+      "name": "steveyegge-beads",
+      "source": {
+        "source": "github",
+        "repo": "steveyegge/beads"
+      },
+      "description": "Memory upgrade system for coding agents that enables persistent state management and contextual recall across conversations.",
+      "category": "code_general",
+      "tags": [
+        "agent-memory",
+        "context-management",
+        "agent-enhancement",
+        "agent memory",
+        "state management",
+        "context preservation",
+        "coding assistant",
+        "persistent state"
+      ]
+    },
+    {
+      "name": "greensock-gsap-skills-1",
+      "source": {
+        "source": "github",
+        "repo": "greensock/gsap-skills"
+      },
+      "description": "Specialized guidance for GSAP ScrollTrigger plugin, enabling scroll-based animations and interactive effects.",
+      "category": "code_general",
+      "tags": [
+        "animation-library",
+        "scroll-effects",
+        "interaction-design",
+        "gsap",
+        "scrolltrigger",
+        "scroll-animations",
+        "web-dev",
+        "ux"
+      ]
+    },
+    {
+      "name": "martinholovsky-claude-skills-generator",
+      "source": {
+        "source": "github",
+        "repo": "martinholovsky/claude-skills-generator"
+      },
+      "description": "Claude skill generator for GreenSock Animation Platform (GSAP) animations and interactive effects.",
+      "category": "code_general",
+      "tags": [
+        "animation",
+        "javascript",
+        "generator",
+        "gsap",
+        "creative"
+      ]
+    },
+    {
+      "name": "cercova-studios-terminal-agent-plugins",
+      "source": {
+        "source": "github",
+        "repo": "cercova-studios/terminal-agent-plugins"
+      },
+      "description": "A collection of agent plugins designed for terminal-based workflows and command execution within Claude Code.",
+      "category": "code_general",
+      "tags": [
+        "agent-plugin",
+        "terminal-integration",
+        "command-execution",
+        "agent",
+        "plugin",
+        "terminal",
+        "cli",
+        "command"
+      ]
+    },
+    {
+      "name": "hkuds-cli-anything",
+      "source": {
+        "source": "github",
+        "repo": "hkuds/cli-anythin"
+      },
+      "description": "Transform any CLI tool into an AI-powered interface for enhanced command automation and interaction.",
+      "category": "code_general",
+      "tags": [
+        "cli-automation",
+        "productivity",
+        "ai-enhancement",
+        "cli",
+        "automation",
+        "command-line",
+        "tools"
+      ]
+    },
+    {
+      "name": "affaan-m-everything-claude-code-78",
+      "source": {
+        "source": "github",
+        "repo": "affaan-m/everything-claude-code"
+      },
+      "description": "Analyzes Claude code repositories to extract patterns, dependencies, and architectural insights. Useful for developers conducting codebase audits and understanding project structure.",
+      "category": "code_general",
+      "tags": [
+        "code-review",
+        "static-analysis",
+        "architecture",
+        "code-analysis",
+        "repository-scan",
+        "codebase-audit",
+        "patterns",
+        "dependencies"
+      ]
+    },
+    {
+      "name": "vivalalova-agent-ide",
+      "source": {
+        "source": "github",
+        "repo": "vivalalova/agent-ide"
+      },
+      "description": "AI-powered code intelligence toolkit for refactoring, analysis, and quality assessment. Helps developers identify issues and improve code automatically.",
+      "category": "code_general",
+      "tags": [
+        "code-review",
+        "refactoring",
+        "static-analysis",
+        "code-analysis",
+        "quality-assessment",
+        "ai-intelligence"
+      ]
+    },
+    {
+      "name": "cloudrumbles-pair-programming",
+      "source": {
+        "source": "github",
+        "repo": "cloudrumbles/pair-programmin"
+      },
+      "description": "Claude Code plugin enabling collaborative pair programming workflows and team development.",
+      "category": "code_general",
+      "tags": [
+        "collaboration-tool",
+        "pair-programming",
+        "collaboration",
+        "development",
+        "teamwork"
+      ]
+    },
+    {
+      "name": "natifridman-claude-plugins",
+      "source": {
+        "source": "github",
+        "repo": "natifridman/claude-plugins"
+      },
+      "description": "Shared workflow definitions for team code review standards and project setup processes.",
+      "category": "code_general",
+      "tags": [
+        "collaboration",
+        "code-review",
+        "process-automation",
+        "code review",
+        "team standards",
+        "project setup",
+        "process"
+      ]
+    },
+    {
+      "name": "meain-dotfiles",
+      "source": {
+        "source": "github",
+        "repo": "meain/dotfiles"
+      },
+      "description": "Skill for creating conventional-style git commits grouped by component when managing dotfiles and configuration changes.",
+      "category": "code_general",
+      "tags": [
+        "git-automation",
+        "commit-messages",
+        "config-management",
+        "git",
+        "dotfiles",
+        "commit",
+        "automation",
+        "workflow"
+      ]
+    },
+    {
+      "name": "shenjingnan-xiaozhi-client",
+      "source": {
+        "source": "github",
+        "repo": "shenjingnan/xiaozhi-clien"
+      },
+      "description": "Generates contextual, reviewer-friendly commit messages automatically from code changes.",
+      "category": "code_general",
+      "tags": [
+        "git-automation",
+        "code-review",
+        "commit-messages",
+        "git",
+        "commit",
+        "automation",
+        "workflow"
+      ]
+    },
+    {
+      "name": "claude-code-community-ireland-claude-code-resources",
+      "source": {
+        "source": "github",
+        "repo": "Claude-Code-Community-Ireland/claude-code-resources"
+      },
+      "description": "Community-curated collection of skills, agents, templates, PRDs, and prompts maintained by Claude Code Community Ireland.",
+      "category": "code_general",
+      "tags": [
+        "community-driven",
+        "resource-hub",
+        "templates",
+        "community",
+        "resources",
+        "skills",
+        "agents"
+      ]
+    },
+    {
+      "name": "nowledge-co-community",
+      "source": {
+        "source": "github",
+        "repo": "nowledge-co/community"
+      },
+      "description": "Community repository for Nowledge Labs products, hosting shared resources and contributions for AI-powered development tools.",
+      "category": "code_general",
+      "tags": [
+        "community",
+        "hub",
+        "collaboration",
+        "nowledge",
+        "resources",
+        "open-source"
+      ]
+    },
+    {
+      "name": "augmentcode-context-engine-plugin",
+      "source": {
+        "source": "github",
+        "repo": "augmentcode/context-engine-plugin"
+      },
+      "description": "Context Engine Model Context Protocol by Augment Code. Manages and optimizes context flow for improved Claude Code performance.",
+      "category": "code_general",
+      "tags": [
+        "context-optimization",
+        "mcp-protocol",
+        "performance",
+        "context-engine",
+        "mcp",
+        "protocol",
+        "optimization",
+        "augment-code"
+      ]
+    },
+    {
+      "name": "shakestzd-contextune",
+      "source": {
+        "source": "github",
+        "repo": "shakestzd/contextune"
+      },
+      "description": "Precision context optimization for Claude Code reducing token usage by 95% with modular plans and parallel workflows. Achieves 81% cost reduction.",
+      "category": "code_general",
+      "tags": [
+        "cost-optimization",
+        "context-engineering",
+        "performance-tuning",
+        "context-optimization",
+        "token-efficiency",
+        "cost-reduction",
+        "modular-planning"
+      ]
+    },
+    {
+      "name": "ramziddin-solid-skills",
+      "source": {
+        "source": "github",
+        "repo": "ramziddin/solid-skills"
+      },
+      "description": "Provides guidance on SOLID software design principles to improve code architecture, maintainability, and extensibility.",
+      "category": "code_general",
+      "tags": [
+        "code-quality",
+        "design-patterns",
+        "developer-education",
+        "solid-principles",
+        "code-architecture",
+        "best-practices"
+      ]
+    },
+    {
+      "name": "timbrinded-kiln",
+      "source": {
+        "source": "github",
+        "repo": "timbrinded/kiln"
+      },
+      "description": "Marketplace of Claude Code plugins focused on refining raw code into polished design patterns and architectures.",
+      "category": "code_general",
+      "tags": [
+        "design-patterns",
+        "code-review",
+        "architecture",
+        "design",
+        "patterns",
+        "plugins",
+        "code-quality"
+      ]
+    },
+    {
+      "name": "arevlo-claude-code-workflows",
+      "source": {
+        "source": "github",
+        "repo": "arevlo/claude-code-workflows"
+      },
+      "description": "Claude Code plugins for design-to-code conversion, context management, and development best practices. Streamlines the process of converting design artifacts to functional code.",
+      "category": "code_general",
+      "tags": [
+        "code-generation",
+        "design-integration",
+        "workflow-automation",
+        "design-to-code",
+        "workflows",
+        "context-management",
+        "best-practices"
+      ]
+    },
+    {
+      "name": "rylaa-claude-agent-workflows",
+      "source": {
+        "source": "github",
+        "repo": "Rylaa/claude-agent-workflows"
+      },
+      "description": "Pixelbyte plugin collection for Figma-to-code conversion, frontend development, and code review automation.",
+      "category": "code_general",
+      "tags": [
+        "design-to-code",
+        "code-review",
+        "frontend",
+        "figma",
+        "automation",
+        "design"
+      ]
+    },
+    {
+      "name": "athola-claude-night-market",
+      "source": {
+        "source": "github",
+        "repo": "athola/claude-night-marke"
+      },
+      "description": "19 production-ready plugins for git workflows, code review, spec-driven development, and resource optimization. Comprehensive toolkit for shipping quality code.",
+      "category": "code_general",
+      "tags": [
+        "code-quality",
+        "git-integration",
+        "dev-workflow",
+        "code-review",
+        "git-workflows",
+        "architecture",
+        "optimization",
+        "production"
+      ]
+    },
+    {
+      "name": "jasonkuhrt-experiment-symlink-claude-marketplace",
+      "source": {
+        "source": "github",
+        "repo": "jasonkuhrt/experiment-symlink-claude-marketplace"
+      },
+      "description": "Demonstrates symlink-to-cache workflow enabling live plugin development within Claude Code.",
+      "category": "code_general",
+      "tags": [
+        "developer-workflow",
+        "plugin-development",
+        "symlink",
+        "development",
+        "live-coding",
+        "workflow",
+        "cache"
+      ]
+    },
+    {
+      "name": "spences10-claude-code-toolkit",
+      "source": {
+        "source": "github",
+        "repo": "spences10/claude-code-toolk"
+      },
+      "description": "Self-improving toolkit for Claude Code that enhances performance, skills, and includes essential MCP integrations.",
+      "category": "code_general",
+      "tags": [
+        "development-toolkit",
+        "performance-optimization",
+        "toolkit",
+        "performance",
+        "skills",
+        "mcp",
+        "self-improvement"
+      ]
+    },
+    {
+      "name": "worldflowai-everything-claude-code",
+      "source": {
+        "source": "github",
+        "repo": "WorldFlowAI/everything-claude-code"
+      },
+      "description": "Comprehensive toolkit with agents, commands, skills, rules, and hooks for productive AI-assisted development workflows.",
+      "category": "code_general",
+      "tags": [
+        "comprehensive-toolkit",
+        "workflow-hooks",
+        "agents",
+        "commands",
+        "skills",
+        "development-toolkit",
+        "hooks"
+      ]
+    },
+    {
+      "name": "joa23-claude-zed-follow",
+      "source": {
+        "source": "github",
+        "repo": "joa23/claude-zed-follow"
+      },
+      "description": "Claude Code plugin that auto-opens files in the Zed editor as Claude works. Synchronizes editor state with AI-driven development.",
+      "category": "code_general",
+      "tags": [
+        "editor-integration",
+        "developer-tools",
+        "automation",
+        "zed",
+        "editor",
+        "integration",
+        "development",
+        "synchronization"
+      ]
+    },
+    {
+      "name": "majjoha-nvim-context",
+      "source": {
+        "source": "github",
+        "repo": "majjoha/nvim-contex"
+      },
+      "description": "Bridge integration between running Neovim instances and agentic coding tools for seamless editor integration.",
+      "category": "code_general",
+      "tags": [
+        "editor-integration",
+        "neovim-plugin",
+        "development-workflow",
+        "neovim",
+        "context",
+        "editor",
+        "integration",
+        "agentic-coding"
+      ]
+    },
+    {
+      "name": "mcp-use-mcp-use",
+      "source": {
+        "source": "github",
+        "repo": "mcp-use/mcp-use"
+      },
+      "description": "Complete framework for building MCP applications and servers for Claude, ChatGPT, and AI agents with integrated tooling.",
+      "category": "code_general",
+      "tags": [
+        "framework",
+        "agent-development",
+        "multi-platform",
+        "mcp",
+        "agent",
+        "development"
+      ]
+    },
+    {
+      "name": "raintree-technology-claude-starter",
+      "source": {
+        "source": "github",
+        "repo": "raintree-technology/claude-starter"
+      },
+      "description": "Comprehensive Claude Code framework with 40+ skills, meta-commands, TOON format for token savings, and workflow automation with skill orchestration.",
+      "category": "code_general",
+      "tags": [
+        "framework",
+        "automation",
+        "skill-orchestration",
+        "starter-kit",
+        "skills",
+        "token-optimization"
+      ]
+    },
+    {
+      "name": "1broseidon-marketplace",
+      "source": {
+        "source": "github",
+        "repo": "1broseidon/marketplace"
+      },
+      "description": "Curated collection of Claude Code plugins specifically for fullstack development teams and workflows.",
+      "category": "code_general",
+      "tags": [
+        "plugin-marketplace",
+        "fullstack",
+        "plugins",
+        "marketplace",
+        "curated",
+        "development"
+      ]
+    },
+    {
+      "name": "lbildzinkas-claude-code-market-place",
+      "source": {
+        "source": "github",
+        "repo": "lbildzinkas/claude-code-market-place"
+      },
+      "description": "Professional collection of Claude Code plugins for fullstack development with FastAPI, React, and modern web technologies.",
+      "category": "code_general",
+      "tags": [
+        "fullstack-dev",
+        "web-dev",
+        "framework-tools",
+        "fastapi",
+        "react",
+        "fullstack",
+        "web-development",
+        "professional"
+      ]
+    },
+    {
+      "name": "dherman-claude-plugins",
+      "source": {
+        "source": "github",
+        "repo": "dherman/claude-plugins"
+      },
+      "description": "Automates rewriting git commit sequences to create clean, readable branches optimized for code review workflows.",
+      "category": "code_general",
+      "tags": [
+        "code-review",
+        "git-tools",
+        "automation",
+        "git",
+        "commits",
+        "refactoring"
+      ]
+    },
+    {
+      "name": "m16khb-claude-integration",
+      "source": {
+        "source": "github",
+        "repo": "m16khb/claude-integration"
+      },
+      "description": "Smart Git command wrapper and utility plugin for Claude Code with enhanced version control workflows.",
+      "category": "code_general",
+      "tags": [
+        "git-automation",
+        "vcs-integration",
+        "git",
+        "version-control",
+        "commands",
+        "workflow",
+        "utilities"
+      ]
+    },
+    {
+      "name": "boostvolt-claude-code-lsps",
+      "source": {
+        "source": "github",
+        "repo": "boostvolt/claude-code-lsps"
+      },
+      "description": "Language server protocol integrations for Claude Code covering 20+ languages. Enables syntax highlighting, type checking, and intelligent code completion.",
+      "category": "code_general",
+      "tags": [
+        "code-intelligence",
+        "development-tools",
+        "language-support",
+        "lsp",
+        "language-servers",
+        "syntax-highlighting",
+        "multi-language"
+      ]
+    },
+    {
+      "name": "manifestdocs-rocket-index",
+      "source": {
+        "source": "github",
+        "repo": "manifestdocs/rocket-index"
+      },
+      "description": "AI-focused language server providing 15-800x performance improvements over traditional LSPs with minimal RAM usage.",
+      "category": "code_general",
+      "tags": [
+        "developer-tools",
+        "performance-optimization",
+        "language-server",
+        "lsp",
+        "performance",
+        "ai-optimization"
+      ]
+    },
+    {
+      "name": "boristane-agent-skills",
+      "source": {
+        "source": "github",
+        "repo": "boristane/agent-skills"
+      },
+      "description": "Logging best practices and utilities for Claude agent skills development. Helps structure and debug agent behavior with clean, actionable logs.",
+      "category": "code_general",
+      "tags": [
+        "logging-framework",
+        "agent-development",
+        "debugging-tools",
+        "logging",
+        "debugging",
+        "agent",
+        "best-practices",
+        "monitoring"
+      ]
+    },
+    {
+      "name": "dahlia-logtape",
+      "source": {
+        "source": "github",
+        "repo": "dahlia/logtape"
+      },
+      "description": "Structured logging framework for better observability and debugging in applications.",
+      "category": "code_general",
+      "tags": [
+        "logging-framework",
+        "observability",
+        "development-tools",
+        "logging",
+        "debugging",
+        "logtape",
+        "tracing"
+      ]
+    },
+    {
+      "name": "ajanraj-claude-lsp-plugins",
+      "source": {
+        "source": "github",
+        "repo": "ajanraj/claude-lsp-plugins"
+      },
+      "description": "Fast language server protocol plugins for Claude Code supporting TypeScript, Python, and other languages.",
+      "category": "code_general",
+      "tags": [
+        "code-editor",
+        "language-support",
+        "development-tools",
+        "lsp",
+        "typescript",
+        "python",
+        "language-server"
+      ]
+    },
+    {
+      "name": "yungweng-claude-lsp-servers",
+      "source": {
+        "source": "github",
+        "repo": "yungweng/claude-lsp-servers"
+      },
+      "description": "Language Server Protocol support for TypeScript, Python, and Go in Claude Code, providing accurate code intelligence and refactoring capabilities.",
+      "category": "code_general",
+      "tags": [
+        "code-intelligence",
+        "language-support",
+        "lsp",
+        "typescript",
+        "python",
+        "go"
+      ]
+    },
+    {
+      "name": "flocasts-flo-llm-tools",
+      "source": {
+        "source": "github",
+        "repo": "flocasts/flo-llm-tools"
+      },
+      "description": "MCP servers, skills, and hooks collection for Claude Code with FloSports integrations.",
+      "category": "code_general",
+      "tags": [
+        "mcp-server",
+        "integration",
+        "api",
+        "sports",
+        "llm-tools",
+        "mcp"
+      ]
+    },
+    {
+      "name": "knowsuchagency-mcp2cli",
+      "source": {
+        "source": "github",
+        "repo": "knowsuchagency/mcp2cl"
+      },
+      "description": "Tool that converts Model Context Protocol servers into command-line interfaces, enabling terminal-based access to MCP functionality and integration.",
+      "category": "code_general",
+      "tags": [
+        "cli-tool",
+        "mcp-bridge",
+        "terminal",
+        "mcp",
+        "cli",
+        "command-line",
+        "protocol",
+        "integration"
+      ]
+    },
+    {
+      "name": "evgenygurin-claude-mem0-project-memory",
+      "source": {
+        "source": "github",
+        "repo": "evgenygurin/claude-mem0-project-memory"
+      },
+      "description": "Intelligent project memory management for Claude Code using Mem0, automatically capturing decisions, patterns, and context across development sessions.",
+      "category": "code_general",
+      "tags": [
+        "memory-management",
+        "context-preservation",
+        "knowledge-base",
+        "memory",
+        "mem0",
+        "project-context",
+        "decisions",
+        "patterns"
+      ]
+    },
+    {
+      "name": "killerapp-mem8-plugin",
+      "source": {
+        "source": "github",
+        "repo": "killerapp/mem8-plugin"
+      },
+      "description": "Memory-augmented development plugin for Claude Code that maintains context across sessions with lightweight memory commands.",
+      "category": "code_general",
+      "tags": [
+        "memory-management",
+        "context-preservation",
+        "development-tools",
+        "memory",
+        "context",
+        "sessions",
+        "development",
+        "agents"
+      ]
+    },
+    {
+      "name": "chronista-club-claude-plugin-chronista-style",
+      "source": {
+        "source": "github",
+        "repo": "chronista-club/claude-plugin-chronista-style"
+      },
+      "description": "Claude Code plugin for Chronista workflow methodology with development skills and command hooks.",
+      "category": "code_general",
+      "tags": [
+        "workflow-tools",
+        "dev-methodology",
+        "skills",
+        "chronista",
+        "workflow",
+        "methodology",
+        "development",
+        "style"
+      ]
+    },
+    {
+      "name": "daniel-ddtech-mcplite",
+      "source": {
+        "source": "github",
+        "repo": "daniel-ddtech/mcplite"
+      },
+      "description": "Lightweight context optimization for Claude Code reducing token overhead in development workflows.",
+      "category": "code_general",
+      "tags": [
+        "performance-optimization",
+        "context-management",
+        "efficiency",
+        "context",
+        "optimization",
+        "lightweight",
+        "tokens"
+      ]
+    },
+    {
+      "name": "ponderingbgi-ralph-loop-pp",
+      "source": {
+        "source": "github",
+        "repo": "ponderingBGI/ralph-loop-pp"
+      },
+      "description": "Claude Code plugin for autonomous code optimization using Ralph technique with parallel workers and git isolation.",
+      "category": "code_general",
+      "tags": [
+        "code-optimization",
+        "autonomous-agents",
+        "refactoring",
+        "optimization",
+        "autonomous",
+        "parallel",
+        "git"
+      ]
+    },
+    {
+      "name": "brkalow-openctl",
+      "source": {
+        "source": "github",
+        "repo": "brkalow/openctl"
+      },
+      "description": "Control and orchestration plugin for managing Claude Code operations and workflows.",
+      "category": "code_general",
+      "tags": [
+        "orchestration",
+        "automation",
+        "control",
+        "management",
+        "operations"
+      ]
+    },
+    {
+      "name": "twofoldtech-dakota-studio",
+      "source": {
+        "source": "github",
+        "repo": "twofoldtech-dakota/studio"
+      },
+      "description": "High-performance orchestration layer providing industrial-grade clarity and precision for AI-assisted development workflows.",
+      "category": "code_general",
+      "tags": [
+        "orchestration",
+        "ai-workflow",
+        "developer-tools",
+        "ai-development",
+        "performance",
+        "engineering"
+      ]
+    },
+    {
+      "name": "ccplugins-awesome-claude-code-plugins",
+      "source": {
+        "source": "github",
+        "repo": "ccplugins/awesome-claude-code-plugins"
+      },
+      "description": "Curated directory of slash commands, subagents, MCP servers, and hooks for Claude Code with community-maintained listings.",
+      "category": "code_general",
+      "tags": [
+        "plugin-directory",
+        "resource-curation",
+        "community-list",
+        "plugins",
+        "mcp-servers",
+        "slash-commands",
+        "curated-list",
+        "claude-code"
+      ]
+    },
+    {
+      "name": "hekmon8-awesome-claude-code-plugins",
+      "source": {
+        "source": "github",
+        "repo": "hekmon8/awesome-claude-code-plugins"
+      },
+      "description": "Curated directory of best Claude Code plugins for productive and creative vibe coding workflows.",
+      "category": "code_general",
+      "tags": [
+        "plugin-directory",
+        "resource-guide",
+        "awesome list",
+        "plugins",
+        "curated",
+        "claudde code"
+      ]
+    },
+    {
+      "name": "fortiumpartners-ensemble",
+      "source": {
+        "source": "github",
+        "repo": "FortiumPartners/ensemble"
+      },
+      "description": "Modular Claude Code plugins designed for AI-augmented development workflows. Extensible architecture for team collaboration.",
+      "category": "code_general",
+      "tags": [
+        "plugin-ecosystem",
+        "development-tools",
+        "modularity",
+        "plugin",
+        "modular",
+        "ecosystem",
+        "development",
+        "ai-augmented"
+      ]
+    },
+    {
+      "name": "melodic-software-claude-code-plugins",
+      "source": {
+        "source": "github",
+        "repo": "melodic-software/claude-code-plugins"
+      },
+      "description": "Comprehensive plugin collection covering ecosystem support, documentation, and development guidance for Claude Code workflows.",
+      "category": "code_general",
+      "tags": [
+        "plugin-collection",
+        "documentation",
+        "developer-tools",
+        "plugins",
+        "ecosystem",
+        "development",
+        "guides"
+      ]
+    },
+    {
+      "name": "hyperskill-claude-code-marketplace",
+      "source": {
+        "source": "github",
+        "repo": "hyperskill/claude-code-marketplace"
+      },
+      "description": "Professionally maintained collection of Claude Code plugins by Hyperskill for educational and development use.",
+      "category": "code_general",
+      "tags": [
+        "plugin-library",
+        "education",
+        "professional",
+        "hyperskill",
+        "plugins",
+        "development",
+        "curated"
+      ]
+    },
+    {
+      "name": "luebken-claude-plugins",
+      "source": {
+        "source": "github",
+        "repo": "luebken/claude-plugins"
+      },
+      "description": "A curated collection of Claude plugins developed by Matthias Luebken. Offers various productivity and development tools for Claude users.",
+      "category": "code_general",
+      "tags": [
+        "plugin-library",
+        "productivity-tools",
+        "code-automation",
+        "plugins",
+        "claude",
+        "productivity",
+        "tools",
+        "collection"
+      ]
+    }
+  ]
+}
